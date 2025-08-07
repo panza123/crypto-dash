@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from "react";
 import HomePage from "./pages/Home";
 import { Routes, Route } from "react-router-dom";
-import AboutPage from "./pages/about";
+import AboutPage from "./pages/About";
 import Header from "./components/Header";
-import NotFoundPage from "./pages/not-found";
-import CoinDetailsPage from "./pages/coin-details";
+import NotFoundPage from "./pages/NotFound";
+import CoinDetailsPage from "./pages/CoinDetails";
 const API_URL = import.meta.env.VITE_API_URL;
 
 const App = () => {
